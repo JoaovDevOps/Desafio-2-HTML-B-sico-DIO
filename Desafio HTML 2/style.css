@@ -1,0 +1,121 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.main {
+  max-width: 800px;
+  margin: auto;
+  height: 95vh; /* ocupa tela inteira */
+  overflow-y: auto; /* só ela rola */
+  padding-right: 15px;
+}
+.main img {
+  width: 100%;
+}
+ul {
+  list-style: none;
+  padding-left: 5px;
+}
+a {
+  color: #0078d4;
+  transition: 0.3s;
+}
+a:hover {
+  color: #0056a1;
+  text-decoration: underline;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #000, #222);
+  color: white;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo img {
+  width: 50px;
+  margin-right: 15px;
+}
+
+.wiki h1 {
+  margin: 0;
+  color: #f9f9fb;
+}
+.bar {
+  background-color: #f9f9fb;
+  padding: 15px;
+  border-top: solid 1px #cdcdcd;
+  border-bottom: solid 1px #cdcdcd;
+}
+.content {
+  max-width: 1440px;
+  margin: auto;
+  display: grid;
+  gap: 3rem;
+  grid-template-areas: "sidebar main anchors";
+  grid-template-columns: minmax(0, 15rem) minmax(0, 2.5fr) minmax(0, 15rem);
+  height: 100vh; /* ocupa a tela toda */
+}
+.footer {
+  min-height: 80px;
+  border-top: solid 1px #cdcdcd;
+  background-color: #222; /* escuro */
+  color: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+.anchors {
+  border-right: solid 1px #cdcdcd;
+  position: sticky;
+  top: 0;
+  height: 95vh; /* ocupa altura toda */
+  overflow-y: auto;
+}
+.sidebar {
+  border-left: solid 1px #cdcdcd;
+  padding-left: 15px;
+  position: sticky;
+  top: 0;
+  height: 95vh;
+  overflow-y: auto;
+}
+figure {
+  text-align: center;
+}
+.sidebar,
+.anchors {
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+.sidebar ul li {
+  margin: 8px 0;
+}
+.sidebar ul li a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+.sidebar ul li a:hover {
+  background-color: #eaeaea;
+}
+.anchors ul li {
+  margin: 8px 0;
+}
+.anchors ul li a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+.anchors ul li a:hover {
+  background-color: #eaeaea;
+}
